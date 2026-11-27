@@ -1,4 +1,5 @@
-python-dotenv
+fastapi[standard]~=0.163
 httpx
-psycopg[binary]
 pytest
+python-dotenv
+psycopg[binary]
